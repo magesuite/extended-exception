@@ -5,4 +5,4 @@
 "Web - url/method and remote IP of the current web request","Web - url/method and remote IP of the current web request"
 "Memory peak usage","Memory peak usage"
 "Memory usage","Memory usage"
-"Extra data - arbitrary extra data like app mode and global variables ($_POST, $_GET, $_SESSION, $_COOKIE)","Extra data - arbitrary extra data like app mode and global variables ($_POST, $_GET, $_SESSION, $_COOKIE)"
+"Extra data - app mode, $_GET and $_POST with credentials masked, cookie names and basic request headers","Extra data - app mode, $_GET and $_POST with credentials masked, cookie names and basic request headers"
